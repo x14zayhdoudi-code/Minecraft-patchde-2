@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+      - copilot/artx-ray-mobile
 
 permissions:
   contents: read
